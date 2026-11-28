@@ -1,0 +1,6 @@
+{
+  "recorded_hours": 35.94277777777778,
+  "false_alarms": "alarms on real normal-activity recordings, counted per hour",
+  "injected": "+[20, 30, 40] bpm for 60 s added while resting; 10 random injections per subject and size; SYNTHETIC stress test",
+  "heart_rate_source": "ECG-derived reference HR from PPG-DaLiA, standing in for the band HR"
+}

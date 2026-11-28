@@ -1,0 +1,8 @@
+{
+  "model": "activity_rf.joblib",
+  "onnx_file": "activity_rf.onnx",
+  "onnx_size_kb": 35392.8,
+  "latency_ms_per_window_cpu": 0.039,
+  "agreement_with_sklearn": 1.0,
+  "note": "latency measured on this laptop CPU, not on a phone"
+}

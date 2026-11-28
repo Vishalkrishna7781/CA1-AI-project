@@ -1,0 +1,8 @@
+{
+  "n_trials": 4505,
+  "n_subjects": 38,
+  "n_fall_trials": 1798,
+  "n_adl_trials": 2707,
+  "window": "1.0s before to 2.0s after the peak acceleration",
+  "cv": "StratifiedGroupKFold, 5 folds, split by subject"
+}

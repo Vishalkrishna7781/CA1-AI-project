@@ -1,0 +1,24 @@
+{
+  "Baseline: peak-acceleration threshold": {
+    "recall_sensitivity": 0.9032258064516129,
+    "specificity": 0.7934983376431474,
+    "precision": 0.7439303710490152,
+    "f1": 0.8158754081888973,
+    "accuracy": 0.8372918978912319,
+    "tn": 2148,
+    "fp": 559,
+    "fn": 174,
+    "tp": 1624
+  },
+  "Proposed: random forest": {
+    "recall_sensitivity": 0.9744160177975528,
+    "specificity": 0.9892870336165497,
+    "precision": 0.9837170129140932,
+    "f1": 0.9790444258172674,
+    "accuracy": 0.9833518312985572,
+    "tn": 2678,
+    "fp": 29,
+    "fn": 46,
+    "tp": 1752
+  }
+}

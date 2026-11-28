@@ -1,0 +1,16 @@
+{
+  "n_windows": 46834,
+  "n_subjects": 15,
+  "window": "8 s, step 2 s",
+  "windows_per_class": {
+    "sitting": 4525,
+    "stairs": 3198,
+    "table_soccer": 2268,
+    "cycling": 3434,
+    "driving": 6793,
+    "lunch": 13507,
+    "walking": 4649,
+    "working": 8460
+  },
+  "cv": "StratifiedGroupKFold, 5 folds, split by subject"
+}

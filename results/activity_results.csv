@@ -1,0 +1,4 @@
+model,accuracy,macro_f1
+Baseline 1: majority class,0.2884015885894863,0.05596112096252962
+Baseline 2: depth-2 tree on motion std only,0.3838877738395183,0.21506561073673713
+Proposed: random forest,0.6661186317632489,0.693923767092784

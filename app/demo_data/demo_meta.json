@@ -1,0 +1,63 @@
+{
+  "activity": {
+    "features": [
+      "acc_mag_mean",
+      "acc_mag_std",
+      "acc_mag_min",
+      "acc_mag_max",
+      "acc_mag_energy",
+      "acc_mean_abs_diff",
+      "acc_x_std",
+      "acc_y_std",
+      "acc_z_std",
+      "acc_dom_freq",
+      "acc_band_ratio",
+      "temp_mean",
+      "temp_slope"
+    ],
+    "holdout_subject": "S15",
+    "class_codes": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "class_names": {
+      "1": "sitting",
+      "2": "stairs",
+      "3": "table_soccer",
+      "4": "cycling",
+      "5": "driving",
+      "6": "lunch",
+      "7": "walking",
+      "8": "working"
+    }
+  },
+  "fall": {
+    "features": [
+      "svm_max",
+      "svm_min",
+      "svm_mean",
+      "svm_std",
+      "svm_range",
+      "post_mean",
+      "post_std",
+      "gyro_max",
+      "gyro_mean",
+      "jerk_max",
+      "tilt_change_deg"
+    ],
+    "holdout_subjects": [
+      "SA21",
+      "SA22",
+      "SA23",
+      "SE15"
+    ],
+    "baseline_threshold_g": 3.6116504683111237
+  },
+  "note": "Demo models were trained WITHOUT the held-out subjects. Not a research result."
+}

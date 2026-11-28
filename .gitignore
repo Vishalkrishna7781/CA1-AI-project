@@ -1,0 +1,29 @@
+# Python environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# IDE
+.vscode/
+.idea/
+
+# Dataset files - do not upload raw datasets
+data/raw/
+
+# Temporary files
+*.log
+*.tmp
+.DS_Store
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+# Generated processed feature caches
+data/processed/ppg_dalia_features.csv
+data/processed/sisfall_features.csv

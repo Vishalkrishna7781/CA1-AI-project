@@ -1,0 +1,20 @@
+{
+  "features": [
+    "svm_max",
+    "svm_min",
+    "svm_mean",
+    "svm_std",
+    "svm_range",
+    "post_mean",
+    "post_std",
+    "gyro_max",
+    "gyro_mean",
+    "jerk_max",
+    "tilt_change_deg"
+  ],
+  "classes": [
+    "ADL",
+    "Fall"
+  ],
+  "baseline_threshold_g": 3.5930577572876987
+}
